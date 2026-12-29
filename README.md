@@ -11,7 +11,9 @@ I build multiplayer games in Unreal Engine 5 and the tools around them.
 - Server-authoritative flight with client prediction, tested with simulated latency and packet loss
 - Automated pipeline from 3D model to rigged, animated, game-ready dragon
 - Terrain generator for an erosion-based open world (`Python`, `NumPy`)
-- [Development log — flight animations and character preview](https://github.com/tecnaordie/tecnaordie/tree/main/devlog)
+- [Development log — hatchlings, flight and breath tests](https://github.com/tecnaordie/tecnaordie/tree/main/devlog)
+
+[![Five hatchling designs](devlog/hatchlings.jpg)](devlog/README.md)
 
 ### [GPU Health Check](https://github.com/tecnaordie/gpu-health-check) · prototype
 `PowerShell` `JavaScript` `WebGPU`
