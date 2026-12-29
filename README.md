@@ -11,6 +11,7 @@ I build multiplayer games in Unreal Engine 5 and the tools around them.
 - Server-authoritative flight with client prediction, tested with simulated latency and packet loss
 - Automated pipeline from 3D model to rigged, animated, game-ready dragon
 - Terrain generator for an erosion-based open world (`Python`, `NumPy`)
+- [Development log — flight animations and character preview](https://github.com/tecnaordie/tecnaordie/tree/main/devlog)
 
 ### [GPU Health Check](https://github.com/tecnaordie/gpu-health-check) · prototype
 `PowerShell` `JavaScript` `WebGPU`
@@ -28,3 +29,4 @@ I build multiplayer games in Unreal Engine 5 and the tools around them.
 ## Core skills
 
 C++ · Python · JavaScript · Unreal Engine · Godot · Blender · SQL · Linux · Git
+
