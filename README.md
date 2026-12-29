@@ -15,6 +15,13 @@ I build multiplayer games in Unreal Engine 5 and the tools around them.
 
 [![Five hatchling designs](devlog/hatchlings.jpg)](devlog/README.md)
 
+### [Dragon Pipeline](https://github.com/tecnaordie/dragon-pipeline)
+`Python` `Blender`
+- One command turns a raw dragon mesh into a rigged, animated, game-ready model
+- Skin weights repair themselves from measured stretching; 12 animation clips generated in code
+
+[![Walk, wing flap and roar clips on three dragons](https://raw.githubusercontent.com/tecnaordie/dragon-pipeline/main/showcase.gif)](https://github.com/tecnaordie/dragon-pipeline)
+
 ### [GPU Health Check](https://github.com/tecnaordie/gpu-health-check) · prototype
 `PowerShell` `JavaScript` `WebGPU`
 - Checks a used graphics card before you buy it: VRAM test, load test, mining-use estimate
