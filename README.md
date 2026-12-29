@@ -34,6 +34,7 @@ I build multiplayer games in Unreal Engine 5 and the tools around them.
 ## Also working on
 
 - Automated video production
+- [glb-inspector](https://github.com/tecnaordie/glb-inspector): open a `.glb` 3D model in the browser and inspect it
 
 ## Core skills
 
