@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Baran 👋
 
-<!--
-**tecnaordie/tecnaordie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a developer who enjoys building software, games, automation systems and exploring what’s possible with AI.
 
-Here are some ideas to get you started:
+### My focus
+- Software development and APIs
+- Game development with Unreal Engine and Godot
+- AI-assisted development and creative workflows
+- Automation, databases and digital tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+Python · JavaScript · SQL · FastAPI · Unreal Engine · Godot · Linux · Git
+
+### Projects
+I work on game prototypes, Discord bots, automation tools and digital products. Selected public projects and demos will be featured here as they become available.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/baran-tas-dev/)
