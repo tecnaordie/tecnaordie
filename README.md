@@ -1,17 +1,26 @@
-# Hi, I'm Baran 👋
+# Baran Taş · Game and tools developer
 
-I’m a developer who enjoys building software, games, automation systems and exploring what’s possible with AI.
+I build multiplayer games in Unreal Engine 5 and the tools around them.
 
-### My focus
-- Software development and APIs
-- Game development with Unreal Engine and Godot
-- AI-assisted development and creative workflows
-- Automation, databases and digital tools
+📍 Istanbul · [LinkedIn](https://www.linkedin.com/in/baran-tas-dev/)
 
-### Technologies
-Python · JavaScript · SQL · FastAPI · Unreal Engine · Godot · Linux · Git
+## Featured
 
-### Projects
-I work on game prototypes, Discord bots, automation tools and digital products. Selected public projects and demos will be featured here as they become available.
+### Co-op dragon flight game · in development
+`Unreal Engine 5` `C++` `multiplayer`
+- Server-authoritative flight with client prediction, tested with simulated latency and packet loss
+- Automated pipeline from 3D model to rigged, animated, game-ready dragon
+- Terrain generator for an erosion-based open world (`Python`, `NumPy`)
 
-[Connect on LinkedIn](https://www.linkedin.com/in/baran-tas-dev/)
+### [GPU Health Check](https://github.com/tecnaordie/gpu-health-check) · prototype
+`PowerShell` `JavaScript` `WebGPU`
+- Checks a used graphics card before you buy it: VRAM test, load test, mining-use estimate
+- Runs from a USB stick, no install
+
+## Also working on
+
+- Automated video production and code-driven music editing
+
+## Core skills
+
+C++ · Python · JavaScript · Unreal Engine · Godot · Blender · SQL · Linux · Git
