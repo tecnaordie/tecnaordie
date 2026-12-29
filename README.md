@@ -17,9 +17,13 @@ I build multiplayer games in Unreal Engine 5 and the tools around them.
 - Checks a used graphics card before you buy it: VRAM test, load test, mining-use estimate
 - Runs from a USB stick, no install
 
+### [AMV Master](https://github.com/tecnaordie/claude-skills/tree/main/amv-master)
+`Python` `PyTorch` `ffmpeg`
+- Beat-synced video editing engine with GPU frame interpolation, upscaling and transitions, packaged as a Claude Code skill
+
 ## Also working on
 
-- Automated video production and code-driven music editing
+- Automated video production
 
 ## Core skills
 
